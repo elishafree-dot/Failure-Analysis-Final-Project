@@ -33,7 +33,7 @@
       "caveat": "Only two overloaded specimens; for each held-out overload one is present in training. Prior overload is not measured local residual stress."
     },
     "treatment_plus_overload": {
-      "mae": 22004.854486026652,
+      "mae": 22004.85448602666,
       "rmse": 28906.49931781394,
       "r2": 0.9171135277884447,
       "n_specimens": 14,
@@ -87,10 +87,10 @@
       "caveat": "No quantitative local residual stress magnitude, no independent held-out residual-stress condition, only 6 aggregate rows. Interaction fits 4 parameters on 4 training rows per fold."
     },
     "rs_interaction": {
-      "mae": 2.0143948602885072e-05,
-      "rmse": 3.503835276566568e-05,
-      "r2": 0.8651371307104463,
-      "mae_log_rate": 0.16238445280485614,
+      "mae": 2.0143948602884804e-05,
+      "rmse": 3.503835276566543e-05,
+      "r2": 0.8651371307104482,
+      "mae_log_rate": 0.16238445280485495,
       "n_group_condition_rows": 6,
       "n_heldout_deltaK_folds": 3,
       "target": "published da/dN (mm/cycle)",
