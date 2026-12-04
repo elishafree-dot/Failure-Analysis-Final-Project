@@ -92,3 +92,15 @@ See [DATA_DICTIONARY](docs/DATA_DICTIONARY.md), [VALIDATION](docs/RESULTS_VERIFI
 The course rubric requires **your own public or authorized GitHub repository URL**. This ZIP is **GitHub-ready but is not a live repository**. Create a repository in your account, upload/commit these files, and submit its real URL. Do **not** submit the upstream `aws/amazon-sagemaker-examples` URL as if it were your own final project.
 
 The separate Phase III recording is described by the course announcement. Any upload, academic-integrity, or remaining course-specific instructions are controlled by Brightspace.
+## GitHub publication and submission status (December 2026)
+
+This private repository contains the reproducible **Python source**, three source CSV datasets, tests, a Colab entry notebook, Markdown 5S final report and supporting documentation. The analysis can regenerate performance metrics and PNG figures via `python -m src.fcg_analysis`.
+
+**Binary attachments:** the formatted PDF and slide decks are included in the separately supplied course submission ZIP, but **are not yet uploaded to this GitHub repository**. They need to be added with GitHub's **Add file → Upload files** action, keeping these paths:
+
+- `report/Final_Project_Report_5S.pdf`
+- `slides/Phase_I_Proposal.pptx`
+- `slides/Phase_II_Implementation.pptx`
+- `slides/Phase_III_Recorded_Presentation.pptx`
+
+The `notebooks/MECH509_Phases_II_III_Reproducible_Analysis.ipynb` file is a clean runnable entry point; the separately supplied submission ZIP also has the executed original notebook with saved outputs. The repository is **private**, so Dr. Hafezi needs collaborator access to review it. See `docs/PROJECT_CHECKLIST.md`.
