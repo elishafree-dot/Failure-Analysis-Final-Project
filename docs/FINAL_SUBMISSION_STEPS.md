@@ -11,15 +11,15 @@ Your private repository: https://github.com/elishafree-dot/Failure-Problems
 - Final 5S PDF automatically generated and committed by GitHub Actions
 - User guide, data dictionary, verification notes, changelog and checklist
 
-## Upload the remaining PowerPoint files
-Download and unzip the complete package in your ChatGPT conversation. In GitHub, open the repository; choose `Add file → Upload files` and drag the three PPTX files from the local package **using their correct subfolders**:
-- `slides/Phase_I_Proposal.pptx`
-- `slides/Phase_II_Implementation.pptx`
-- `slides/Phase_III_Recorded_Presentation.pptx`
+## Original submitted presentations — uploaded
 
-GitHub's standard web upload places files into the **folder currently open**. To preserve paths, open `report` or `slides` first, then upload there.
+All three original PowerPoint presentations are already committed to the private GitHub repository, with original filenames and unchanged slide contents:
 
-The original executed notebook in the ZIP is optional supporting evidence; the repository already contains the simpler reproducible Colab entry point.
+- `slides/MECH509_PhaseI_Elisha_Falope (1)(1).pptx`
+- `slides/MECH509_PhaseII (1).pptx`
+- `slides/MECH509_PhaseIII.pptx`
+
+You do **not** need to upload them again. The repository includes the runnable Colab entry notebook and a finalized 5S PDF.
 
 ## Verify
 Open the README and Markdown report, verify that CSV files and `src/fcg_analysis.py` are visible. From a local copy, run:
