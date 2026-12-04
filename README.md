@@ -48,10 +48,10 @@ Offline execution is supported: the three small CSVs included under `data/raw/` 
 ├── src/fcg_analysis.py       # executable deterministic analysis
 ├── tests/test_analysis.py    # regression and integrity tests
 ├── data/raw/                 # source-derived CSVs with provenance
-├── notebooks/                # original executed Colab research notebook
+├── notebooks/                # runnable Colab reproduction notebook
 ├── outputs/figures/          # generated result charts
 ├── outputs/metrics/          # generated predictions and metrics
-├── report/                   # consolidated final 5S report (.md, .pdf, .docx)
+├── report/                   # consolidated final 5S report (.md, .pdf)
 ├── slides/                   # historical phases I, II, III presentations
 └── docs/                     # user guide, data dictionary, quality checks, sustainability
 ```
@@ -89,17 +89,17 @@ See [DATA_DICTIONARY](docs/DATA_DICTIONARY.md), [VALIDATION](docs/RESULTS_VERIFI
 
 ## Submission instructions
 
-The course rubric requires **your own public or authorized GitHub repository URL**. This ZIP is **GitHub-ready but is not a live repository**. Create a repository in your account, upload/commit these files, and submit its real URL. Do **not** submit the upstream `aws/amazon-sagemaker-examples` URL as if it were your own final project.
+The course rubric requires **your own public or authorized GitHub repository URL**. This project is published in your private repository: https://github.com/elishafree-dot/Failure-Problems. Give Dr. Hafezi authorized access before submitting that link; do **not** submit the upstream `aws/amazon-sagemaker-examples` URL as if it were your own final project.
 
 The separate Phase III recording is described by the course announcement. Any upload, academic-integrity, or remaining course-specific instructions are controlled by Brightspace.
-## GitHub publication and submission status (December 2026)
+## Current GitHub files and presentation evidence
 
-This private repository contains the reproducible **Python source**, three source CSV datasets, tests, a Colab entry notebook, Markdown 5S final report and supporting documentation. The analysis can regenerate performance metrics and PNG figures via `python -m src.fcg_analysis`.
+This private repository includes the executable Python source, three source CSV datasets, tests, a runnable Colab entry notebook, 5S final report in Markdown and PDF, six generated figures, and supporting documentation. Reproduce the analyses with `python -m src.fcg_analysis`; GitHub Actions has also run the verification tests.
 
-**PDF report:** GitHub Actions has successfully generated and committed the final report PDF from the 5S Markdown report. **Slide decks:** original PPTX presentation binaries are still in the separately supplied course submission ZIP, but have not been uploaded to this GitHub repository. Add them using GitHub's **Add file → Upload files** action:
+**Original submitted presentations** (uploaded without changing slide content; original filenames restored):
 
-- `slides/Phase_I_Proposal.pptx`
-- `slides/Phase_II_Implementation.pptx`
-- `slides/Phase_III_Recorded_Presentation.pptx`
+- [Phase I — MECH509_PhaseI_Elisha_Falope (1)(1).pptx](slides/MECH509_PhaseI_Elisha_Falope%20%281%29%281%29.pptx)
+- [Phase II — MECH509_PhaseII (1).pptx](slides/MECH509_PhaseII%20%281%29.pptx)
+- [Phase III — MECH509_PhaseIII.pptx](slides/MECH509_PhaseIII.pptx)
 
-The `notebooks/MECH509_Phases_II_III_Reproducible_Analysis.ipynb` file is a clean runnable entry point; the separately supplied submission ZIP also has the executed original notebook with saved outputs. The repository is **private**, so Dr. Hafezi needs collaborator access to review it. See `docs/PROJECT_CHECKLIST.md`.
+The PDF report is at [report/Final_Project_Report_5S.pdf](report/Final_Project_Report_5S.pdf). These historical slide files document phase submissions; the final report integrates and extends the analyses. For submission status see [Final submission steps](docs/FINAL_SUBMISSION_STEPS.md). As the repository is **private**, Dr. Hafezi must have collaborator access to open the link.
