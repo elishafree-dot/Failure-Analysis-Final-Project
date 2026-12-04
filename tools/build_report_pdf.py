@@ -22,11 +22,6 @@ content = markdown.markdown(
     extensions=["tables", "fenced_code", "toc", "sane_lists", "attr_list"],
     output_format="html5",
 )
-content = re.sub(
-    r"<a href=[\"']([^\\"']+)[\"']",
-    lambda m: '<a href="' + m.group(1) + '"',
-    content,
-)
 title = front.get("title", "Fatigue Crack Growth and Residual Stress")
 author = front.get("author", "MECH 509/698")
 date = front.get("date", "")
