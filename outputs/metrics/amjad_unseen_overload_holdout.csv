@@ -1,0 +1,3 @@
+specimen_id,condition,cold_expanded,max_nominal_stress_MPa,prior_overload_MPa,load_ratio,frequency_Hz,failure_cycles,first_observed_crack_cycles,first_observed_crack_mm,observed_propagation_cycles,source,predicted_propagation_cycles
+C10,cold_expanded_overload,1,170,-92.7,0.1,19,208200,104900,0.6,103300,"Amjad et al. 2017, Tables 2–3; DOI 10.1098/rsos.171100",222433.33333333334
+C11,cold_expanded_overload,1,170,-125.0,0.1,19,130300,74200,0.5,56100,"Amjad et al. 2017, Tables 2–3; DOI 10.1098/rsos.171100",222433.33333333334
