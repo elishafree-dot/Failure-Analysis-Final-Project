@@ -8,12 +8,11 @@ Your private repository: https://github.com/elishafree-dot/Failure-Problems
 - Required Python dependencies and five automated tests
 - Colab entry notebook for analyses
 - Markdown final report organized by the 5S framework
+- Final 5S PDF automatically generated and committed by GitHub Actions
 - User guide, data dictionary, verification notes, changelog and checklist
 
-## Upload the remaining large files
-Download and unzip the complete package in your ChatGPT conversation. In GitHub, open the repository; choose `Add file → Upload files` and drag the PDF and three PPTX files from the local package **using their correct subfolders**:
-
-- `report/Final_Project_Report_5S.pdf`
+## Upload the remaining PowerPoint files
+Download and unzip the complete package in your ChatGPT conversation. In GitHub, open the repository; choose `Add file → Upload files` and drag the three PPTX files from the local package **using their correct subfolders**:
 - `slides/Phase_I_Proposal.pptx`
 - `slides/Phase_II_Implementation.pptx`
 - `slides/Phase_III_Recorded_Presentation.pptx`
