@@ -4,7 +4,8 @@
 - [x] README and complete executable Python source
 - [x] Source CSV data, tests, and Colab notebook entry point
 - [x] GitHub repository initialized
-- [ ] Upload finalized PDF report and slide-deck binaries to GitHub (or submit them separately in Brightspace if permitted)
+- [x] Generate final PDF from the 5S Markdown report using the reproducible GitHub Actions workflow
+- [ ] Upload the three PowerPoint slide-deck binaries to GitHub (or submit separately in Brightspace if permitted)
 - [ ] Confirm report/README links match all uploaded paths
 - [ ] Grant Dr. Hafezi access to this private repository or change visibility as required
 - [ ] Submit the actual GitHub URL to Brightspace
