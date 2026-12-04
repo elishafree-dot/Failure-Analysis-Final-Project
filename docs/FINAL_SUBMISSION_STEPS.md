@@ -1,6 +1,6 @@
 # Final submission instructions
 
-Your private repository: https://github.com/elishafree-dot/Failure-Problems
+Your public repository: https://github.com/elishafree-dot/Failure-Analysis-Final-Project
 
 ## Already in GitHub
 - README and reproducible Python source
@@ -13,7 +13,7 @@ Your private repository: https://github.com/elishafree-dot/Failure-Problems
 
 ## Original submitted presentations — uploaded
 
-All three original PowerPoint presentations are already committed to the private GitHub repository, with original filenames and unchanged slide contents:
+All three original PowerPoint presentations are already committed to the public GitHub repository, with original filenames and unchanged slide contents:
 
 - `slides/MECH509_PhaseI_Elisha_Falope (1)(1).pptx`
 - `slides/MECH509_PhaseII (1).pptx`
@@ -33,6 +33,6 @@ python -m unittest discover -s tests -v
 Expected: five tests passing, with model figures and metrics regenerated locally.
 
 ## Access and course submission
-This repository is private; invite Dr. Hafezi as a GitHub collaborator through **Settings → Collaborators**, or follow his precise visibility requirement. A private repository link by itself does not grant viewing permission. Submit the actual URL above and your final PDF in the course's submission portal, using any required separate video/slide submission instructions.
+This repository is public; Dr. Hafezi can open the URL directly without a GitHub collaborator invitation. Submit the actual URL above and your final PDF in the course's submission portal, using any required separate video/slide submission instructions.
 
 Scientific caveat: the titanium model uses a residual-stress **condition indicator**, not verified local stress magnitudes. Do not overclaim material-level validation.
