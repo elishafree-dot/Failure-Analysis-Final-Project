@@ -96,9 +96,8 @@ The separate Phase III recording is described by the course announcement. Any up
 
 This private repository contains the reproducible **Python source**, three source CSV datasets, tests, a Colab entry notebook, Markdown 5S final report and supporting documentation. The analysis can regenerate performance metrics and PNG figures via `python -m src.fcg_analysis`.
 
-**Binary attachments:** the formatted PDF and slide decks are included in the separately supplied course submission ZIP, but **are not yet uploaded to this GitHub repository**. They need to be added with GitHub's **Add file → Upload files** action, keeping these paths:
+**PDF report:** GitHub Actions has successfully generated and committed the final report PDF from the 5S Markdown report. **Slide decks:** original PPTX presentation binaries are still in the separately supplied course submission ZIP, but have not been uploaded to this GitHub repository. Add them using GitHub's **Add file → Upload files** action:
 
-- `report/Final_Project_Report_5S.pdf`
 - `slides/Phase_I_Proposal.pptx`
 - `slides/Phase_II_Implementation.pptx`
 - `slides/Phase_III_Recorded_Presentation.pptx`
