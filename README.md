@@ -89,12 +89,12 @@ See [DATA_DICTIONARY](docs/DATA_DICTIONARY.md), [VALIDATION](docs/RESULTS_VERIFI
 
 ## Submission instructions
 
-The course rubric requires **your own public or authorized GitHub repository URL**. This project is published in your private repository: https://github.com/elishafree-dot/Failure-Problems. Give Dr. Hafezi authorized access before submitting that link; do **not** submit the upstream `aws/amazon-sagemaker-examples` URL as if it were your own final project.
+The course rubric requires **your own public or authorized GitHub repository URL**. This project is published in your private repository: https://github.com/elishafree-dot/Failure-Analysis-Final-Project. Give Dr. Hafezi authorized access before submitting that link; do **not** submit the upstream `aws/amazon-sagemaker-examples` URL as if it were your own final project.
 
 The separate Phase III recording is described by the course announcement. Any upload, academic-integrity, or remaining course-specific instructions are controlled by Brightspace.
 ## Current GitHub files and presentation evidence
 
-This private repository includes the executable Python source, three source CSV datasets, tests, a runnable Colab entry notebook, 5S final report in Markdown and PDF, six generated figures, and supporting documentation. Reproduce the analyses with `python -m src.fcg_analysis`; GitHub Actions has also run the verification tests.
+This public repository includes the executable Python source, three source CSV datasets, tests, a runnable Colab entry notebook, 5S final report in Markdown and PDF, six generated figures, and supporting documentation. Reproduce the analyses with `python -m src.fcg_analysis`; GitHub Actions has also run the verification tests.
 
 **Original submitted presentations** (uploaded without changing slide content; original filenames restored):
 
@@ -102,4 +102,4 @@ This private repository includes the executable Python source, three source CSV 
 - [Phase II — MECH509_PhaseII (1).pptx](slides/MECH509_PhaseII%20%281%29.pptx)
 - [Phase III — MECH509_PhaseIII.pptx](slides/MECH509_PhaseIII.pptx)
 
-The PDF report is at [report/Final_Project_Report_5S.pdf](report/Final_Project_Report_5S.pdf). These historical slide files document phase submissions; the final report integrates and extends the analyses. For submission status see [Final submission steps](docs/FINAL_SUBMISSION_STEPS.md). As the repository is **private**, Dr. Hafezi must have collaborator access to open the link.
+The PDF report is at [report/Final_Project_Report_5S.pdf](report/Final_Project_Report_5S.pdf). These historical slide files document phase submissions; the final report integrates and extends the analyses. For submission status see [Final submission steps](docs/FINAL_SUBMISSION_STEPS.md). As the repository is **public**, Dr. Hafezi can open the GitHub link without a collaborator invitation.
