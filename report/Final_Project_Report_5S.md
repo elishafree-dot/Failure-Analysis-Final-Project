@@ -2,16 +2,17 @@
 title: "Fatigue Crack-Growth Prediction and Residual-Stress Conditions"
 subtitle: "Final Project Report — 5S Framework | MECH 509/698 Failure Analysis"
 author: "Elisha Falope"
-date: "December 2, 2026"
+date: "December 3, 2026"
 ---
 
 **Course:** MECH 509/698 — Failure Analysis  
 **Instructor:** Dr. Hadi Hafezi  
 **Author:** Elisha Falope  
 **Submission type:** Consolidated final report for Phases I, II, and III  
+**Project repository:** [https://github.com/elishafree-dot/Failure-Analysis-Final-Project](https://github.com/elishafree-dot/Failure-Analysis-Final-Project)  
 **Research method:** Ordinary Least Squares (OLS) regression applied to published fatigue experiments
 
-> **Executive summary.** This project investigated whether a transparent least-squares workflow can explain and predict fatigue crack-growth behavior and whether residual-stress treatments or load history matter when conditions change. In Phase I, the project was scoped around Paris' Law and a literature study of UniGrow. Phase II implemented a log-linear OLS crack-growth-rate model on eight digitized trajectories from the classic Virkler aluminum experiment, separating specimens between training and testing (held-out R² = 0.9877; MAE = 5.39 × 10⁻⁶ mm/cycle). Phase III introduced independent published experiments on residual stresses: a 14-specimen Amjad aluminum *propagation-interval* dataset and six published Zangeneh titanium *da/dN* rate entries. In the interval study, including recorded prior overload reduced cross-validated MAE from 43,565 to 22,005 cycles; in the measured-rate study, a residual-stress-condition interaction reduced MAE from 2.278 × 10⁻⁵ to 2.014 × 10⁻⁵ mm/cycle but **increased RMSE**. Thus, model performance is context-sensitive, and the limited published data do not establish a transferable quantitative effect of local residual stress in MPa. The final product is a GitHub-ready, versionable research repository with reproducible Python code, data, tests, figures, presentations and this 5S report.
+> **Executive summary.** This project investigated whether a transparent least-squares workflow can explain and predict fatigue crack-growth behavior and whether residual-stress treatments or load history matter when conditions change. In Phase I, the project was scoped around Paris' Law and a literature study of UniGrow. Phase II implemented a log-linear OLS crack-growth-rate model on eight digitized trajectories from the classic Virkler aluminum experiment, separating specimens between training and testing (held-out R² = 0.9877; MAE = 5.39 × 10⁻⁶ mm/cycle). Phase III introduced independent published experiments on residual stresses: a 14-specimen Amjad aluminum *propagation-interval* dataset and six published Zangeneh titanium *da/dN* rate entries. In the interval study, including recorded prior overload reduced cross-validated MAE from 43,565 to 22,005 cycles; in the measured-rate study, a residual-stress-condition interaction reduced MAE from 2.278 × 10⁻⁵ to 2.014 × 10⁻⁵ mm/cycle but **increased RMSE**. Thus, model performance is context-sensitive, and the limited published data do not establish a transferable quantitative effect of local residual stress in MPa. The final product is a published, versionable GitHub research repository with reproducible Python code, data, tests, figures, presentations and this 5S report.
 
 # 1. Seiri (Sort) — Define the essentials
 
@@ -138,7 +139,7 @@ MECH509_Fatigue_Crack_Growth_5S_Final/
 | scikit-learn | `LinearRegression`, `GroupShuffleSplit`, `LeaveOneOut`, metrics |
 | Matplotlib | Reproducible scientific plots |
 | Jupyter/Google Colab | Original iterative implementation and recorded execution evidence |
-| Git/GitHub | Repository/version-control and final handoff; actual online GitHub URL must be created by project author |
+| Git/GitHub | Version control and public submission repository: [https://github.com/elishafree-dot/Failure-Analysis-Final-Project](https://github.com/elishafree-dot/Failure-Analysis-Final-Project) |
 | PowerPoint + Word/Markdown/PDF | Presentation evidence and report dissemination |
 
 ## 3.4 Development workflow
@@ -313,7 +314,7 @@ Across Phases I–III, the project progressed from a fracture-mechanics research
 
 **The principal result is not that residual stress has been completely solved by OLS.** Rather, the experiments and model comparisons demonstrate that residual-stress-related conditions and prior loading history matter to fatigue crack behavior and that a baseline model can fail when important physical context changes. The next scientifically necessary step is a larger, independently validated, specimen-resolved experimental dataset of actual residual-stress magnitudes and crack-growth rates, followed by physics-informed validation of crack closure and `K_res(a)` effects.
 
-The final deliverable is a maintainable **GitHub-ready** source repository and consolidated 5S report. Its actual public GitHub URL cannot be stated until the repository is created under the student's account. The report and submitted code establish evidence of what has and has not been completed; they do not imply a deployment-ready life-prediction system.
+The final deliverable is a maintainable source repository and consolidated 5S report. The public project repository is available at [https://github.com/elishafree-dot/Failure-Analysis-Final-Project](https://github.com/elishafree-dot/Failure-Analysis-Final-Project). The report and submitted code establish evidence of what has and has not been completed; they do not imply a deployment-ready life-prediction system.
 
 # 8. References
 
@@ -335,8 +336,8 @@ The final deliverable is a maintainable **GitHub-ready** source repository and c
 | Final consolidated report | This report in Markdown and PDF | Prepared |
 | Complete source code | `src/fcg_analysis.py` | Prepared |
 | README.md | Repository root | Prepared |
-| Presentation slides | `slides/Phase_I`, `Phase_II`, `Phase_III` | Archived |
-| **Real GitHub repository URL** | Student-created GitHub repository | **Not yet created by this local package** |
+| Original presentation slides | `slides/MECH509_PhaseI_Elisha_Falope (1)(1).pptx`, `slides/MECH509_PhaseII (1).pptx`, `slides/MECH509_PhaseIII.pptx` | Published, unchanged |
+| **Real GitHub repository URL** | [https://github.com/elishafree-dot/Failure-Analysis-Final-Project](https://github.com/elishafree-dot/Failure-Analysis-Final-Project) | **Published, public** |
 | Phase III video | Separate Phase III announcement requires 30-minute recorded presentation | Submit independently as directed; 5S final GitHub rubric calls demo video optional |
 
 **Grading scheme transcribed from the course's final report instructions:** Phase I 30%, Phase II 25%, Phase III 25%, final report/GitHub 20%. The total project represents 40% of the course grade, so the last component can contribute up to 8 overall course percentage points. The formula is `ProjectScore = 0.30 P1 + 0.25 P2 + 0.25 P3 + 0.20 FinalReport`, and its course contribution is `0.40 × ProjectScore`.
