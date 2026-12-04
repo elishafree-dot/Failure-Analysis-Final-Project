@@ -17,18 +17,20 @@ jobs:
         with:
           python-version: '3.11'
           cache: 'pip'
-      - name: Install dependencies
-        run: pip install -r requirements.txt
+      - name: Install dependencies and report converter
+        run: pip install -r requirements.txt markdown weasyprint
       - name: Reproduce outputs
         run: python -m src.fcg_analysis --quiet
       - name: Run five verification tests
         run: python -m unittest discover -s tests -v
-      - name: Publish generated figures and metrics
+      - name: Generate final 5S report PDF
+        run: python tools/build_report_pdf.py
+      - name: Publish report PDF, generated figures and metrics
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -f outputs/figures outputs/metrics
+          git add -f report/Final_Project_Report_5S.pdf outputs/figures outputs/metrics
           if ! git diff --cached --quiet; then
-            git commit -m "Publish reproducible analysis figures and metrics"
+            git commit -m "Publish reproducible report PDF, figures and metrics"
             git push origin HEAD:main
           fi
