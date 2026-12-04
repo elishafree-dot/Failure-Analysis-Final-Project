@@ -1,4 +1,4 @@
-index,source,source_doi,material,condition,residual_stress_present,deltaK_MPa_sqrt_m,da_dN_mm_cycle,data_source,specimen_id
+source,source_doi,material,condition,residual_stress_present,deltaK_MPa_sqrt_m,da_dN_mm_cycle,data_source,specimen_id
 "Zangeneh et al. (2022), Table 2",https://doi.org/10.15282/jmes.16.4.2022.04.0728,Ti-6Al-4V,without_residual_stress,0,51.0,2.74003e-05,printed publication table (not digitized),group average; individual IDs not reported
 "Zangeneh et al. (2022), Table 2",https://doi.org/10.15282/jmes.16.4.2022.04.0728,Ti-6Al-4V,without_residual_stress,0,71.0,8.51999e-05,printed publication table (not digitized),group average; individual IDs not reported
 "Zangeneh et al. (2022), Table 2",https://doi.org/10.15282/jmes.16.4.2022.04.0728,Ti-6Al-4V,without_residual_stress,0,99.0,0.000268091,printed publication table (not digitized),group average; individual IDs not reported
